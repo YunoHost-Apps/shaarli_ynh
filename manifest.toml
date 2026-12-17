@@ -5,7 +5,7 @@ name = "Shaarli"
 description.en = "Save, sort, synchronize and share web addresses"
 description.fr = "Sauvegarder, trier, synchroniser et partager des adresses web"
 
-version = "0.16.11~ynh1"
+version = "0.16.11~ynh2"
 
 maintainers = ["Lapineige"]
 
@@ -77,4 +77,4 @@ ram.runtime = "50M"
     api.protected = true
 
     [resources.apt]
-    packages = "php8.2-cli, php8.2-gettext, php8.2-curl, php8.2-intl, php8.2-gd, php8.2-mbstring, php8.2-simplexml, php8.2-ldap"
+    packages = "php8.4-cli, php8.4-gettext, php8.4-curl, php8.4-intl, php8.4-gd, php8.4-mbstring, php8.4-simplexml, php8.4-ldap"
