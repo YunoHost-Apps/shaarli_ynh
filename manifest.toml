@@ -5,7 +5,7 @@ name = "Shaarli"
 description.en = "Save, sort, synchronize and share web addresses"
 description.fr = "Sauvegarder, trier, synchroniser et partager des adresses web"
 
-version = "0.16.11~ynh1"
+version = "0.17.0~ynh1"
 
 maintainers = ["Lapineige"]
 
@@ -58,8 +58,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/shaarli/Shaarli/releases/download/v0.16.11/shaarli-v0.16.11-full.zip"
-        sha256 = "f60affb376e69ddb33679a1b75604e2c0965cc795f89295a9a8aaa3ba5d9c5e8"
+        url = "https://github.com/shaarli/Shaarli/releases/download/v0.17.0/shaarli-v0.17.0-full.zip"
+        sha256 = "b4dfc996c3920dd9b28383852f5a75aee7571284074f9b9fd3e17466f4b3a5bf"
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "shaarli-v\\d+(\\.\\d+)+-full\\.zip"
 
@@ -77,4 +77,4 @@ ram.runtime = "50M"
     api.protected = true
 
     [resources.apt]
-    packages = "php8.2-cli, php8.2-gettext, php8.2-curl, php8.2-intl, php8.2-gd, php8.2-mbstring, php8.2-simplexml, php8.2-ldap"
+    packages = "php8.5-cli, php8.5-gettext, php8.5-curl, php8.5-intl, php8.5-gd, php8.5-mbstring, php8.5-simplexml, php8.5-ldap"
