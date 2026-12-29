@@ -5,7 +5,7 @@ name = "Shaarli"
 description.en = "Save, sort, synchronize and share web addresses"
 description.fr = "Sauvegarder, trier, synchroniser et partager des adresses web"
 
-version = "0.17.0~ynh1"
+version = "0.18.0~ynh1"
 
 maintainers = ["Lapineige"]
 
@@ -58,8 +58,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/shaarli/Shaarli/releases/download/v0.17.0/shaarli-v0.17.0-full.zip"
-        sha256 = "b4dfc996c3920dd9b28383852f5a75aee7571284074f9b9fd3e17466f4b3a5bf"
+        url = "https://github.com/shaarli/Shaarli/releases/download/v0.18.0/shaarli-v0.18.0-full.zip"
+        sha256 = "a40d764eaade97a0672a6c15da39edf94b64387e6c467bb5a5bfbf380ec75a9b"
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "shaarli-v\\d+(\\.\\d+)+-full\\.zip"
 
